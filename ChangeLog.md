@@ -6,3 +6,8 @@
 
 2016-11-21
 * reduced saving picture time
+
+2017-01-12
+* add GPUImage-like filter groups
+* support plane video
+* TODO: change Lock Axis support and add some UI features
