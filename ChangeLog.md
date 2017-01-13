@@ -1,8 +1,13 @@
+2017-01-13
+* fixed some bugs in Lock Axis support
+* we can ignore rotation of any axis now!
+* TODO: add some UI features, support more panorama (picture) format
+
 2017-01-12
 * add GPUImage-like filter groups
     * filters can be applied before or after rendering to sphere
 * support plane video
-* TODO: change Lock Axis support and add some UI features
+* TODO: fix Lock Axis support and add some UI features
 
 2016-11-26
 * Add Lock Axis support
