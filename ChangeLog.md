@@ -1,3 +1,6 @@
+2017-02-01
+* Finally passed build test on Travis CI (T T)
+
 2017-01-13
 * fixed some bugs in Lock Axis support
 * we can ignore rotation of any axis now!
