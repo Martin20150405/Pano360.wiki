@@ -1,5 +1,10 @@
+2017-02-09
+* Update plane videos
+* Add a demo filter
+
 2017-02-01
-* Finally passed build test on Travis CI (T T)
+* Finally passed build test on Travis CI (T T)  
+* (Don't really have test case though)
 
 2017-01-13
 * fixed some bugs in Lock Axis support
