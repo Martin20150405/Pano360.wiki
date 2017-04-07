@@ -1,3 +1,11 @@
+2017-04
+* Text Hotspot
+* Jitpack
+
+2017-03
+* Simple Hotspot
+* Bug Fixing
+
 2017-02-09
 * Update plane videos
 * Add a demo filter
